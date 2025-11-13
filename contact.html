@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contato — itflowservice</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <a class="brand" href="/">
+        <img src="assets/logo.svg" alt="itflowservice logo" class="logo">
+        <span class="brand-name">itflowservice</span>
+      </a>
+      <nav class="main-nav">
+        <a href="/">Início</a>
+        <a href="about.html">Sobre</a>
+        <a href="contact.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container content">
+      <h1>Contato</h1>
+      <p>Estamos prontos para conversar sobre o seu projeto. Preencha o formulário ou envie um e-mail para contato@itflowservice.com.br</p>
+
+      <form class="contact-form" action="#" method="POST">
+        <label for="name">Nome</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Mensagem</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <p><button class="btn primary" type="submit">Enviar mensagem</button></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>itflowservice</strong>
+        <p>© <span id="year"></span> Todos os direitos reservados.</p>
+      </div>
+      <div>
+        <p>Email: contato@itflowservice.com.br</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
